@@ -15,4 +15,5 @@
 	
     await expect(checkboxTwo).not.toBeChecked();    
 	await page.waitForTimeout(3000);
+	console.log('Checkbox handling test completed successfully');
 	});
