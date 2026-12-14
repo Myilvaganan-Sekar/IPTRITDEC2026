@@ -1,0 +1,12 @@
+Ensure checkbox is selected Promise {
+  <pending>,
+  [Symbol(async_id_symbol)]: 3188,
+  [Symbol(trigger_async_id_symbol)]: 3187,
+  [Symbol(kResourceStore)]: undefined
+}
+Ensure checkbox is DeSelected Promise {
+  <pending>,
+  [Symbol(async_id_symbol)]: 4213,
+  [Symbol(trigger_async_id_symbol)]: 3223,
+  [Symbol(kResourceStore)]: undefined
+}

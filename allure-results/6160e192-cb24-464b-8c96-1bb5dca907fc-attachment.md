@@ -1,0 +1,1345 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - banner [ref=e5]:
+    - generic [ref=e6]:
+      - link [ref=e7] [cursor=pointer]:
+        - /url: /
+      - list [ref=e9]:
+        - listitem [ref=e10] [cursor=pointer]:
+          - link "Flights" [ref=e11]:
+            - /url: /flights/
+            - generic [ref=e14]: Flights
+        - listitem [ref=e15] [cursor=pointer]:
+          - link "Hotels" [ref=e16]:
+            - /url: /hotels/
+            - generic [ref=e19]: Hotels
+        - listitem [ref=e20] [cursor=pointer]:
+          - link "Trains" [ref=e21]:
+            - /url: /trains/
+            - generic [ref=e24]: Trains
+        - listitem [ref=e25] [cursor=pointer]:
+          - link "Cabs" [ref=e26]:
+            - /url: /cars/
+            - generic [ref=e29]: Cabs
+        - listitem [ref=e30] [cursor=pointer]:
+          - link "Bus" [ref=e31]:
+            - /url: /bus/
+            - generic [ref=e34]: Bus
+        - listitem [ref=e35] [cursor=pointer]:
+          - link "Holidays" [ref=e36]:
+            - /url: /giholidays/
+            - generic [ref=e39]: Holidays
+        - listitem [ref=e40] [cursor=pointer]:
+          - link "Forex" [ref=e41]:
+            - /url: https://tripmoney.goibibo.com/partners/gi/forex/listing?utm_source=header_goibibo&utm_medium=desktop
+            - generic [ref=e44]: Forex
+        - listitem [ref=e45] [cursor=pointer]:
+          - link "Insurance" [ref=e46]:
+            - /url: /insurance?cmp=desktop_header
+            - generic [ref=e49]: Insurance
+      - generic [ref=e50]:
+        - link "Manage Booking My Trips" [ref=e51] [cursor=pointer]:
+          - /url: /travelhistory
+          - generic [ref=e54]:
+            - paragraph [ref=e55]: Manage Booking
+            - paragraph [ref=e56]: My Trips
+        - list [ref=e60] [cursor=pointer]:
+          - listitem [ref=e61]: Manage Your Trips
+          - listitem [ref=e62]: Login / Signup
+          - listitem [ref=e63]: Exclusive Offers
+          - listitem [ref=e64]: Earn goCash
+          - listitem [ref=e65]: Manage Your Trips
+          - listitem [ref=e66]: Login / Signup
+  - generic [ref=e69]:
+    - heading "Book Domestic and International Flight Tickets" [level=2] [ref=e70]
+    - generic [ref=e74]:
+      - generic [ref=e75]:
+        - generic [ref=e76]:
+          - list [ref=e77]:
+            - listitem [ref=e78] [cursor=pointer]: Oneway
+            - listitem [ref=e80] [cursor=pointer]: Round Trip
+            - listitem [ref=e82] [cursor=pointer]: Multi City
+          - paragraph [ref=e85]:
+            - text: Book
+            - link "International" [ref=e86] [cursor=pointer]:
+              - /url: /international-flights/
+            - text: and
+            - link "Domestic Flights" [ref=e87] [cursor=pointer]:
+              - /url: /flights/
+        - generic [ref=e88]:
+          - generic [ref=e89]:
+            - generic [ref=e91] [cursor=pointer]:
+              - generic [ref=e92]: From
+              - textbox "From MNL, Ninoy Aquino Intl Philippines" [ref=e93]: Manila
+              - paragraph [ref=e94]:
+                - generic [ref=e95]: MNL, Ninoy Aquino Intl Philippines
+            - generic [ref=e96] [cursor=pointer]: ⇌
+            - generic [ref=e98] [cursor=pointer]:
+              - generic [ref=e99]: To
+              - textbox "To BLR, Bengaluru International Airport India" [ref=e100]: Bengaluru
+              - paragraph [ref=e101]:
+                - generic [ref=e102]: BLR, Bengaluru International Airport India
+            - generic [ref=e104] [cursor=pointer]:
+              - generic [ref=e105]: Departure
+              - textbox "Departure 22 Mar'26 Sunday" [ref=e106]: Saturday, 21 Mar 2026
+              - paragraph [ref=e107]:
+                - generic [ref=e108]: "22"
+                - text: Mar'26
+              - paragraph [ref=e109]: Sunday
+            - generic [ref=e110]:
+              - paragraph [ref=e112] [cursor=pointer]: SAVE MORE
+              - generic [ref=e115] [cursor=pointer]:
+                - generic [ref=e116]: Return
+                - paragraph [ref=e117]: Tap to add a return date for bigger discounts
+            - generic [ref=e119] [cursor=pointer]:
+              - generic [ref=e120]: Travellers & Class
+              - textbox "Travellers & Class 1 Traveller Economy/Premium Economy" [ref=e121]: 0 Infant, 0 Adult, 1 Children
+              - paragraph [ref=e122]:
+                - generic [ref=e123]:
+                  - generic [ref=e124]: "1"
+                  - text: Traveller
+              - paragraph [ref=e125]: Economy/Premium Economy
+          - generic [ref=e127]:
+            - generic [ref=e129]: SPECIAL FARES
+            - generic [ref=e131]:
+              - generic [ref=e134] [cursor=pointer]:
+                - generic [ref=e135]: Regular
+                - generic [ref=e136]: Regular fares
+              - generic [ref=e139] [cursor=pointer]:
+                - generic [ref=e140]: Student
+                - generic [ref=e141]: Extra discounts/baggage
+          - checkbox "<font color='#000000'>Add Zero Cancellation.</font>" [ref=e143] [cursor=pointer]:
+            - generic [ref=e144]:
+              - checkbox [ref=e147]
+              - generic [ref=e150]:
+                - generic [ref=e152]: Add Zero Cancellation.
+                - generic [ref=e154]: Get 100% refund on cancellation.
+              - generic [ref=e156]: View Details
+          - paragraph [ref=e159]:
+            - generic [ref=e160] [cursor=pointer]: Search
+      - paragraph [ref=e164]: Ask me anything
+  - generic [ref=e168]:
+    - generic [ref=e171]:
+      - generic [ref=e172]:
+        - generic [ref=e174]: Offers For You
+        - list [ref=e175]:
+          - listitem [ref=e176] [cursor=pointer]: All
+          - listitem [ref=e177] [cursor=pointer]: Bank Offers
+          - listitem [ref=e178] [cursor=pointer]: Flights
+          - listitem [ref=e179] [cursor=pointer]: Hotels
+          - listitem [ref=e180] [cursor=pointer]: Cabs
+          - listitem [ref=e181] [cursor=pointer]: Bus
+          - listitem [ref=e182] [cursor=pointer]: Trains
+          - generic [ref=e184] [cursor=pointer]: View All
+      - generic [ref=e186]:
+        - generic [ref=e188]:
+          - list [ref=e189]:
+            - listitem [ref=e190] [cursor=pointer]:
+              - generic [ref=e191]:
+                - img "offer img" [ref=e193]
+                - generic [ref=e194]:
+                  - paragraph [ref=e195]: Domestic Hotels
+                  - paragraph [ref=e196]: FLAT 10% OFF* on Flights to Thailand!
+                  - generic [ref=e197]:
+                    - img "timer icon" [ref=e198]
+                    - generic [ref=e199]: Valid till 6th Apr'26
+          - list [ref=e200]:
+            - listitem [ref=e201] [cursor=pointer]:
+              - generic [ref=e202]:
+                - img "offer img" [ref=e204]
+                - generic [ref=e205]:
+                  - paragraph [ref=e206]: Domestic Hotels
+                  - paragraph [ref=e207]: Luxury Stays, Serene Locations, Flexible Cancellation.
+                  - generic [ref=e208]:
+                    - img "timer icon" [ref=e209]
+                    - generic [ref=e210]: Valid till 31st Mar'26
+          - list [ref=e211]:
+            - listitem [ref=e212]:
+              - generic [ref=e215]:
+                - paragraph [ref=e216]: Explore Offers
+                - generic [ref=e217] [cursor=pointer]: View all
+          - list [ref=e218]:
+            - listitem [ref=e219] [cursor=pointer]:
+              - generic [ref=e220]:
+                - img "offer img" [ref=e222]
+                - generic [ref=e223]:
+                  - paragraph [ref=e224]: Domestic Hotels
+                  - paragraph [ref=e225]: Get Free Breakfast & Room Upgrade at Bloom Hotels!
+                  - generic [ref=e226]:
+                    - img "timer icon" [ref=e227]
+                    - generic [ref=e228]: Limited period offer
+          - list [ref=e229]:
+            - listitem [ref=e230] [cursor=pointer]:
+              - generic [ref=e231]:
+                - img "offer img" [ref=e233]
+                - generic [ref=e234]:
+                  - paragraph [ref=e235]: Domestic Hotels
+                  - paragraph [ref=e236]: "Summer Sale Specials: Grab up to 25% OFF* on Hotel Bookings!"
+                  - generic [ref=e237]:
+                    - img "timer icon" [ref=e238]
+                    - generic [ref=e239]: Limited period offer
+          - list [ref=e240]:
+            - listitem [ref=e241] [cursor=pointer]:
+              - generic [ref=e242]:
+                - img "offer img" [ref=e244]
+                - generic [ref=e245]:
+                  - paragraph [ref=e246]: Domestic Hotels
+                  - paragraph [ref=e247]: FLAT 10% OFF* on 7 Apple Group Of Hotels!
+                  - generic [ref=e248]:
+                    - img "timer icon" [ref=e249]
+                    - generic [ref=e250]: Valid till 29th Mar'26
+          - list [ref=e251]:
+            - listitem [ref=e252] [cursor=pointer]:
+              - generic [ref=e253]:
+                - img "offer img" [ref=e255]
+                - generic [ref=e256]:
+                  - paragraph [ref=e257]: Domestic Hotels
+                  - paragraph [ref=e258]: Enjoy up to 30% OFF* on booking with Club Mahindra!
+                  - generic [ref=e259]:
+                    - img "timer icon" [ref=e260]
+                    - generic [ref=e261]: Valid till 28th Mar'26
+          - list [ref=e262]:
+            - listitem [ref=e263] [cursor=pointer]:
+              - generic [ref=e264]:
+                - img "offer img" [ref=e266]
+                - generic [ref=e267]:
+                  - paragraph [ref=e268]: Domestic Hotels
+                  - paragraph [ref=e269]: "Special Offer: Enjoy Breakfast @ ₹1*"
+                  - generic [ref=e270]:
+                    - img "timer icon" [ref=e271]
+                    - generic [ref=e272]: Valid till 30th May'26
+          - list [ref=e273]:
+            - listitem [ref=e274] [cursor=pointer]:
+              - generic [ref=e275]:
+                - img "offer img" [ref=e277]
+                - generic [ref=e278]:
+                  - paragraph [ref=e279]: Bus, Hotels, Cabs, Cabs, Flights, Trains
+                  - paragraph [ref=e280]: Quiz Khelo, Saath Dekho!
+                  - generic [ref=e281]:
+                    - img "timer icon" [ref=e282]
+                    - generic [ref=e283]: Limited period offer
+          - list [ref=e284]:
+            - listitem [ref=e285] [cursor=pointer]:
+              - generic [ref=e286]:
+                - img "offer img" [ref=e288]
+                - generic [ref=e289]:
+                  - paragraph [ref=e290]: Flights
+                  - paragraph [ref=e291]: "New: fly91 flights from select destinations."
+                  - generic [ref=e292]:
+                    - img "timer icon" [ref=e293]
+                    - generic [ref=e294]: Limited period offer
+          - list [ref=e295]:
+            - listitem [ref=e296] [cursor=pointer]:
+              - generic [ref=e297]:
+                - img "offer img" [ref=e299]
+                - generic [ref=e300]:
+                  - paragraph [ref=e301]: Flights
+                  - paragraph [ref=e302]: Flights to Japan Starting @ ₹23,133*
+                  - generic [ref=e303]:
+                    - img "timer icon" [ref=e304]
+                    - generic [ref=e305]: Valid till 30th Mar'26
+        - button "next scroll" [ref=e306] [cursor=pointer]
+    - generic [ref=e318] [cursor=pointer]:
+      - img "gosafe" [ref=e320]
+      - generic [ref=e321]: Read the latest domestic & international travel guidelines here before you travel. Stay safe, travel safe.Read more
+  - generic [ref=e323] [cursor=pointer]: Student goPass
+  - generic [ref=e324]:
+    - generic [ref=e325]:
+      - paragraph [ref=e326]: Popular Flight Routes
+      - list [ref=e327]:
+        - listitem [ref=e328]:
+          - generic [ref=e330]:
+            - paragraph [ref=e331]: Delhi Flights
+            - paragraph [ref=e332]:
+              - generic [ref=e334]:
+                - text: "From:"
+                - link "Mumbai" [ref=e335] [cursor=pointer]:
+                  - /url: http://www.goibibo.com/flights/mumbai-to-new-delhi-flights/
+                - text: ","
+                - link "Pune" [ref=e336] [cursor=pointer]:
+                  - /url: http://www.goibibo.com/flights/pune-to-new-delhi-flights/
+                - text: ","
+                - link "Bangalore" [ref=e337] [cursor=pointer]:
+                  - /url: http://www.goibibo.com/flights/bangalore-to-new-delhi-flights/
+                - text: ","
+                - link "Goa" [ref=e338] [cursor=pointer]:
+                  - /url: http://www.goibibo.com/flights/goa-to-new-delhi-flights/
+        - listitem [ref=e339]:
+          - generic [ref=e341]:
+            - paragraph [ref=e342]: Mumbai Flights
+            - paragraph [ref=e343]:
+              - generic [ref=e345]:
+                - text: "From:"
+                - link "Delhi" [ref=e346] [cursor=pointer]:
+                  - /url: http://www.goibibo.com/flights/new-delhi-to-mumbai-flights/
+                - text: ","
+                - link "Ahmedabad" [ref=e347] [cursor=pointer]:
+                  - /url: http://www.goibibo.com/flights/ahmedabad-to-mumbai-flights/
+                - text: ","
+                - link "Bangalore" [ref=e348] [cursor=pointer]:
+                  - /url: http://www.goibibo.com/flights/bangalore-to-mumbai-flights/
+                - text: ","
+                - link "Chennai" [ref=e349] [cursor=pointer]:
+                  - /url: http://www.goibibo.com/flights/chennai-to-mumbai-flights/
+        - listitem [ref=e350]:
+          - generic [ref=e352]:
+            - paragraph [ref=e353]: Bangalore Flights
+            - paragraph [ref=e354]:
+              - generic [ref=e356]:
+                - text: "From:"
+                - link "Mumbai" [ref=e357] [cursor=pointer]:
+                  - /url: http://www.goibibo.com/flights/mumbai-to-bangalore-flights/
+                - text: ","
+                - link "Kolkata" [ref=e358] [cursor=pointer]:
+                  - /url: http://www.goibibo.com/flights/kolkata-to-bangalore-flights/
+                - text: ","
+                - link "Delhi" [ref=e359] [cursor=pointer]:
+                  - /url: http://www.goibibo.com/flights/new-delhi-to-bangalore-flights/
+                - text: ","
+                - link "Pune" [ref=e360] [cursor=pointer]:
+                  - /url: http://www.goibibo.com/flights/pune-to-bangalore-flights/
+        - listitem [ref=e361]:
+          - generic [ref=e363]:
+            - paragraph [ref=e364]: Goa Flights
+            - paragraph [ref=e365]:
+              - generic [ref=e367]:
+                - text: "From:"
+                - link "Mumbai" [ref=e368] [cursor=pointer]:
+                  - /url: http://www.goibibo.com/flights/mumbai-to-goa-flights/
+                - text: ","
+                - link "Pune" [ref=e369] [cursor=pointer]:
+                  - /url: http://www.goibibo.com/flights/pune-to-goa-flights/
+                - text: ","
+                - link "Delhi" [ref=e370] [cursor=pointer]:
+                  - /url: http://www.goibibo.com/flights/new-delhi-to-goa-flights/
+                - text: ","
+                - link "Indore" [ref=e371] [cursor=pointer]:
+                  - /url: http://www.goibibo.com/flights/indore-to-goa-flights/
+        - listitem [ref=e372]:
+          - generic [ref=e374]:
+            - paragraph [ref=e375]: Jaipur Flights
+            - paragraph [ref=e376]:
+              - generic [ref=e378]:
+                - text: "From:"
+                - link "Mumbai" [ref=e379] [cursor=pointer]:
+                  - /url: http://www.goibibo.com/flights/mumbai-to-jaipur-flights/
+                - text: ","
+                - link "Ahmedabad" [ref=e380] [cursor=pointer]:
+                  - /url: http://www.goibibo.com/flights/ahmedabad-to-jaipur-flights/
+                - text: ","
+                - link "Pune" [ref=e381] [cursor=pointer]:
+                  - /url: http://www.goibibo.com/flights/pune-to-jaipur-flights/
+                - text: ","
+                - link "Bangalore" [ref=e382] [cursor=pointer]:
+                  - /url: http://www.goibibo.com/flights/bangalore-to-jaipur-flights/
+        - listitem [ref=e383]:
+          - generic [ref=e385]:
+            - paragraph [ref=e386]: Kolkata Flights
+            - paragraph [ref=e387]:
+              - generic [ref=e389]:
+                - text: "From:"
+                - link "Mumbai" [ref=e390] [cursor=pointer]:
+                  - /url: http://www.goibibo.com/flights/mumbai-to-kolkata-flights/
+                - text: ","
+                - link "Hyderabad" [ref=e391] [cursor=pointer]:
+                  - /url: http://www.goibibo.com/flights/hyderabad-to-kolkata-flights/
+                - text: ","
+                - link "Delhi" [ref=e392] [cursor=pointer]:
+                  - /url: http://www.goibibo.com/flights/new-delhi-to-kolkata-flights/
+                - text: ","
+                - link "Bangalore" [ref=e393] [cursor=pointer]:
+                  - /url: http://www.goibibo.com/flights/bangalore-to-kolkata-flights/
+        - listitem [ref=e394]:
+          - generic [ref=e396]:
+            - paragraph [ref=e397]: Pune Flights
+            - paragraph [ref=e398]:
+              - generic [ref=e400]:
+                - text: "From:"
+                - link "Delhi" [ref=e401] [cursor=pointer]:
+                  - /url: www.goibibo.com/flights/new-delhi-to-pune-flights/
+                - text: ","
+                - link "Kolkata" [ref=e402] [cursor=pointer]:
+                  - /url: http://www.goibibo.com/flights/kolkata-to-pune-flights/
+                - text: ","
+                - link "Nagpur" [ref=e403] [cursor=pointer]:
+                  - /url: http://www.goibibo.com/flights/nagpur-to-pune-flights/
+                - text: ","
+                - link "Bangalore" [ref=e404] [cursor=pointer]:
+                  - /url: http://www.goibibo.com/flights/bangalore-to-pune-flights/
+        - listitem [ref=e405]:
+          - generic [ref=e407]:
+            - paragraph [ref=e408]: Hyderabad Flights
+            - paragraph [ref=e409]:
+              - generic [ref=e411]:
+                - text: "From:"
+                - link "Mumbai" [ref=e412] [cursor=pointer]:
+                  - /url: http://www.goibibo.com/flights/mumbai-to-hyderabad-flights/
+                - text: ","
+                - link "Delhi" [ref=e413] [cursor=pointer]:
+                  - /url: http://www.goibibo.com/flights/new-delhi-to-hyderabad-flights/
+                - text: ","
+                - link "Kolkata" [ref=e414] [cursor=pointer]:
+                  - /url: http://www.goibibo.com/flights/kolkata-to-hyderabad-flights/
+                - text: ","
+                - link "Bangalore" [ref=e415] [cursor=pointer]:
+                  - /url: http://www.goibibo.com/flights/bangalore-to-hyderabad-flights/
+        - listitem [ref=e416]:
+          - generic [ref=e418]:
+            - paragraph [ref=e419]: Chennai Flights
+            - paragraph [ref=e420]:
+              - generic [ref=e422]:
+                - text: "From:"
+                - link "Mumbai" [ref=e423] [cursor=pointer]:
+                  - /url: http://www.goibibo.com/flights/mumbai-to-chennai-flights/
+                - text: ","
+                - link "Hyderabad" [ref=e424] [cursor=pointer]:
+                  - /url: http://www.goibibo.com/flights/hyderabad-to-chennai-flights/
+                - text: ","
+                - link "Delhi" [ref=e425] [cursor=pointer]:
+                  - /url: http://www.goibibo.com/flights/new-delhi-to-chennai-flights/
+                - text: ","
+                - link "Coimbatore" [ref=e426] [cursor=pointer]:
+                  - /url: http://www.goibibo.com/flights/coimbatore-to-chennai-flights/
+        - listitem [ref=e427]:
+          - generic [ref=e429]:
+            - paragraph [ref=e430]: Ahmedabad Flights
+            - paragraph [ref=e431]:
+              - generic [ref=e433]:
+                - text: "From:"
+                - link "Delhi" [ref=e434] [cursor=pointer]:
+                  - /url: https://www.goibibo.com/flights/new-delhi-to-ahmedabad-flights/
+                - text: ","
+                - link "Mumbai" [ref=e435] [cursor=pointer]:
+                  - /url: https://www.goibibo.com/flights/mumbai-to-ahmedabad-flights/
+                - text: ","
+                - link "Bangalore" [ref=e436] [cursor=pointer]:
+                  - /url: https://www.goibibo.com/flights/bangalore-to-ahmedabad-flights/
+                - text: ","
+                - link "Pune" [ref=e437] [cursor=pointer]:
+                  - /url: https://www.goibibo.com/flights/pune-to-ahmedabad-flights/
+        - listitem [ref=e438]:
+          - generic [ref=e440]:
+            - paragraph [ref=e441]: Patna Flights
+            - paragraph [ref=e442]:
+              - generic [ref=e444]:
+                - text: "From:"
+                - link "Delhi" [ref=e445] [cursor=pointer]:
+                  - /url: http://www.goibibo.com/flights/new-delhi-to-patna-flights/
+                - text: ","
+                - link "Bangalore" [ref=e446] [cursor=pointer]:
+                  - /url: http://www.goibibo.com/flights/bangalore-to-patna-flights/
+                - text: ","
+                - link "Mumbai" [ref=e447] [cursor=pointer]:
+                  - /url: http://www.goibibo.com/flights/mumbai-to-patna-flights/
+                - text: ","
+                - link "Kolkata" [ref=e448] [cursor=pointer]:
+                  - /url: http://www.goibibo.com/flights/kolkata-to-patna-flights/
+        - listitem [ref=e449]:
+          - generic [ref=e451]:
+            - paragraph [ref=e452]: Lucknow Flights
+            - paragraph [ref=e453]:
+              - generic [ref=e455]:
+                - text: "From:"
+                - link "Delhi" [ref=e456] [cursor=pointer]:
+                  - /url: http://www.goibibo.com/flights/new-delhi-to-lucknow-flights/
+                - text: ","
+                - link "Mumbai" [ref=e457] [cursor=pointer]:
+                  - /url: http://www.goibibo.com/flights/mumbai-to-lucknow-flights/
+                - text: ","
+                - link "Bangalore" [ref=e458] [cursor=pointer]:
+                  - /url: http://www.goibibo.com/flights/bangalore-to-lucknow-flights/
+                - text: ","
+                - link "Pune" [ref=e459] [cursor=pointer]:
+                  - /url: http://www.goibibo.com/flights/pune-to-lucknow-flights/
+    - paragraph [ref=e460]: Flight Booking FAQs
+    - generic [ref=e461]:
+      - paragraph [ref=e462] [cursor=pointer]: What are the advantages of online flight booking?
+      - paragraph [ref=e464]:
+        - text: Through online air ticket booking you can easily compare prices of multiple airlines to get your air tickets at lowest rates. Also, it is easy to do
+        - link "online flight booking" [ref=e465] [cursor=pointer]:
+          - /url: https://www.goibibo.com/flights/
+        - text: as multiple payment options are available on websites like Goibibo.
+    - generic [ref=e466]:
+      - paragraph [ref=e467] [cursor=pointer]: When should I book to get best flight ticket prices?
+      - generic [ref=e468]: For best flight ticket prices and flight ticket offers, it is recommended to book at least 3 to 4 weeks in advance for domestic air tickets. For international flight ticket it is recommended to book at least 7 to 8 weeks in advance, so that you can get the best flight ticket prices.
+    - generic [ref=e469]:
+      - paragraph [ref=e470] [cursor=pointer]: How can I book flight tickets online?
+      - paragraph [ref=e472]:
+        - text: With the help of Goibibo, you can easily book both domestic flight tickets and
+        - link "international air tickets" [ref=e473] [cursor=pointer]:
+          - /url: https://www.goibibo.com/international-flights/
+        - text: in simple steps within a few seconds.
+    - generic [ref=e474]:
+      - paragraph [ref=e475] [cursor=pointer]: Why should I make a flight booking from Goibibo?
+      - paragraph [ref=e477]:
+        - text: Along with an easy flight booking process,
+        - link "Goibibo offers" [ref=e478] [cursor=pointer]:
+          - /url: https://www.goibibo.com/offers/flight-offers/
+        - text: various discounts, instant EMI options and credit/ debit card related offers on flight booking. By availing such benefits, you can book air tickets at reasonable prices.
+    - generic [ref=e479]:
+      - paragraph [ref=e480] [cursor=pointer]: In how much time, my flight booking will get confirmed?
+      - generic [ref=e481]: After completing the air ticket booking process on Goibibo, you will get an instant confirmation mail and a message on the registered number and email id respectively.
+    - generic [ref=e482]:
+      - paragraph [ref=e483] [cursor=pointer]: What are some of the popular flight routes?
+      - paragraph [ref=e485]:
+        - text: "Some of the popular domestic flight routes are:"
+        - text: "-"
+        - link "Delhi to Mumbai Flights" [ref=e486] [cursor=pointer]:
+          - /url: https://www.goibibo.com/flights/new-delhi-to-mumbai-flights/
+        - text: "-"
+        - link "Delhi to Bangalore Flights" [ref=e487] [cursor=pointer]:
+          - /url: https://www.goibibo.com/flights/new-delhi-to-bangalore-flights/
+        - text: "-"
+        - link "Mumbai to Bangalore Flights" [ref=e488] [cursor=pointer]:
+          - /url: https://www.goibibo.com/flights/mumbai-to-bangalore-flights/
+        - text: "-"
+        - link "Pune to Delhi Flights" [ref=e489] [cursor=pointer]:
+          - /url: https://www.goibibo.com/flights/pune-to-new-delhi-flights/
+        - text: "-"
+        - link "Delhi to Goa Flights" [ref=e490] [cursor=pointer]:
+          - /url: https://www.goibibo.com/flights/new-delhi-to-goa-flights/
+        - text: "Some of the popular international flight routes are:"
+        - text: "-"
+        - link "Delhi to Dubai Flights" [ref=e491] [cursor=pointer]:
+          - /url: https://www.goibibo.com/international-flights/new-delhi-to-dubai-flights/
+        - text: "-"
+        - link "Kolkata to Bangkok Flights" [ref=e492] [cursor=pointer]:
+          - /url: https://www.goibibo.com/international-flights/kolkata-to-bangkok-flights/
+        - text: "-"
+        - link "Mumbai to Hong Kong Flights" [ref=e493] [cursor=pointer]:
+          - /url: https://www.goibibo.com/international-flights/mumbai-to-hong-kong-flights/
+        - text: "-"
+        - link "Delhi to Bangkok Flights" [ref=e494] [cursor=pointer]:
+          - /url: https://www.goibibo.com/international-flights/new-delhi-to-bangkok-flights/
+        - text: "-"
+        - link "Delhi to Singapore Flights" [ref=e495] [cursor=pointer]:
+          - /url: https://www.goibibo.com/international-flights/new-delhi-to-singapore-flights/
+    - generic [ref=e496]:
+      - paragraph [ref=e497] [cursor=pointer]: Which are the popular airlines for air travel?
+      - paragraph [ref=e499]:
+        - text: "Some of the popular airlines for domestic travel are:"
+        - text: "-"
+        - link "Indigo Airlines" [ref=e500] [cursor=pointer]:
+          - /url: https://www.goibibo.com/airlines/indigo/
+        - text: "-"
+        - link "Air India Airlines" [ref=e501] [cursor=pointer]:
+          - /url: https://www.goibibo.com/airlines/air-india/
+        - text: "-"
+        - link "SpiceJet Airlines" [ref=e502] [cursor=pointer]:
+          - /url: https://www.goibibo.com/airlines/spicejet/
+        - text: "-"
+        - link "GoAir Airlines" [ref=e503] [cursor=pointer]:
+          - /url: https://www.goibibo.com/airlines/goair/
+        - text: "-"
+        - link "AirAsia Airlines" [ref=e504] [cursor=pointer]:
+          - /url: https://www.goibibo.com/airlines/airasia/
+        - text: "Some of the popular airlines for international travel are:"
+        - text: "-"
+        - link "Emirates Airlines" [ref=e505] [cursor=pointer]:
+          - /url: https://www.goibibo.com/airlines/emirates-airlines/
+        - text: "-"
+        - link "Singapore Airlines" [ref=e506] [cursor=pointer]:
+          - /url: https://www.goibibo.com/airlines/singapore-airlines/
+        - text: "-"
+        - link "Thai Airlines" [ref=e507] [cursor=pointer]:
+          - /url: https://www.goibibo.com/airlines/thai-airways/
+        - text: "-"
+        - link "Lufthansa Airlines" [ref=e508] [cursor=pointer]:
+          - /url: https://www.goibibo.com/airlines/lufthansa/
+        - text: "-"
+        - link "Qatar Airways" [ref=e509] [cursor=pointer]:
+          - /url: https://www.goibibo.com/airlines/qatar-airways/
+  - contentinfo [ref=e512]:
+    - generic [ref=e513]:
+      - generic [ref=e514]:
+        - list [ref=e515]:
+          - listitem [ref=e516]:
+            - paragraph [ref=e517]: our products
+          - listitem [ref=e518]:
+            - link "Domestic Hotels" [ref=e519] [cursor=pointer]:
+              - /url: /hotels/
+              - paragraph [ref=e520]: Domestic Hotels
+          - listitem [ref=e521]:
+            - link "International Hotels" [ref=e522] [cursor=pointer]:
+              - /url: /hotels-international/
+              - paragraph [ref=e523]: International Hotels
+          - listitem [ref=e524]:
+            - link "Domestic Flights" [ref=e525] [cursor=pointer]:
+              - /url: /flights/
+              - paragraph [ref=e526]: Domestic Flights
+          - listitem [ref=e527]:
+            - link "International Flights" [ref=e528] [cursor=pointer]:
+              - /url: /international-flights/
+              - paragraph [ref=e529]: International Flights
+          - listitem [ref=e530]:
+            - link "Multi-City Flights" [ref=e531] [cursor=pointer]:
+              - /url: /multicity-flights/
+              - paragraph [ref=e532]: Multi-City Flights
+          - listitem [ref=e533]:
+            - link "Couple Friendly Hotels" [ref=e534] [cursor=pointer]:
+              - /url: /cfhotels/
+              - paragraph [ref=e535]: Couple Friendly Hotels
+          - listitem [ref=e536]:
+            - link "Nearby Getaways" [ref=e537] [cursor=pointer]:
+              - /url: /hotels/
+              - paragraph [ref=e538]: Nearby Getaways
+          - listitem [ref=e539]:
+            - link "Bus Booking" [ref=e540] [cursor=pointer]:
+              - /url: /bus/
+              - paragraph [ref=e541]: Bus Booking
+          - listitem [ref=e542]:
+            - link "Cab Booking" [ref=e543] [cursor=pointer]:
+              - /url: /cars/
+              - paragraph [ref=e544]: Cab Booking
+          - listitem [ref=e545]:
+            - link "Airport Cabs Booking" [ref=e546] [cursor=pointer]:
+              - /url: /cars/airport-cabs/
+              - paragraph [ref=e547]: Airport Cabs Booking
+          - listitem [ref=e548]:
+            - link "Outstation Cabs Booking" [ref=e549] [cursor=pointer]:
+              - /url: /cars/
+              - paragraph [ref=e550]: Outstation Cabs Booking
+          - listitem [ref=e551]:
+            - link "Train Booking" [ref=e552] [cursor=pointer]:
+              - /url: /trains/
+              - paragraph [ref=e553]: Train Booking
+          - listitem [ref=e554]:
+            - link "Go Stay" [ref=e555] [cursor=pointer]:
+              - /url: /gostays/
+              - paragraph [ref=e556]: Go Stay
+          - listitem [ref=e557]:
+            - link "Gift Cards" [ref=e558] [cursor=pointer]:
+              - /url: /user/gift-cards/
+              - paragraph [ref=e559]: Gift Cards
+          - listitem [ref=e560]:
+            - link "Trip Money" [ref=e561] [cursor=pointer]:
+              - /url: https://www.tripmoney.com/
+              - paragraph [ref=e562]: Trip Money
+          - listitem [ref=e563]:
+            - link "Goibibo Advertising Solutions" [ref=e564] [cursor=pointer]:
+              - /url: https://advertising.goibibo.com/ad/solutions/
+              - paragraph [ref=e565]: Goibibo Advertising Solutions
+          - listitem [ref=e566]:
+            - link "Travel Insurance" [ref=e567] [cursor=pointer]:
+              - /url: https://www.goibibo.com/travel-insurance/
+              - paragraph [ref=e568]: Travel Insurance
+        - list [ref=e569]:
+          - listitem [ref=e570]:
+            - paragraph [ref=e571]: about us
+          - listitem [ref=e572]:
+            - link "About Us" [ref=e573] [cursor=pointer]:
+              - /url: /aboutus/
+              - paragraph [ref=e574]: About Us
+          - listitem [ref=e575]:
+            - link "Investor Relations" [ref=e576] [cursor=pointer]:
+              - /url: /info/investors-overview/
+              - paragraph [ref=e577]: Investor Relations
+          - listitem [ref=e578]:
+            - link "Management" [ref=e579] [cursor=pointer]:
+              - /url: /management/
+              - paragraph [ref=e580]: Management
+          - listitem [ref=e581]:
+            - link "Contact Us" [ref=e582] [cursor=pointer]:
+              - /url: /info/contactus/
+              - paragraph [ref=e583]: Contact Us
+          - listitem [ref=e584]:
+            - link "Terms of Services" [ref=e585] [cursor=pointer]:
+              - /url: /info/terms-of-services/
+              - paragraph [ref=e586]: Terms of Services
+          - listitem [ref=e587]:
+            - link "User Agreement" [ref=e588] [cursor=pointer]:
+              - /url: /info/user-agreement/
+              - paragraph [ref=e589]: User Agreement
+          - listitem [ref=e590]:
+            - link "Privacy" [ref=e591] [cursor=pointer]:
+              - /url: /info/privacy/
+              - paragraph [ref=e592]: Privacy
+          - listitem [ref=e593]:
+            - link "Careers" [ref=e594] [cursor=pointer]:
+              - /url: /careers/
+              - paragraph [ref=e595]: Careers
+          - listitem [ref=e596]:
+            - link "YouTube Channel" [ref=e597] [cursor=pointer]:
+              - /url: https://www.youtube.com/user/goibibo
+              - paragraph [ref=e598]: YouTube Channel
+          - listitem [ref=e599]:
+            - link "Technology@Goibibo F" [ref=e600] [cursor=pointer]:
+              - /url: https://tech.goibibo.com/
+              - paragraph [ref=e601]: Technology@Goibibo
+              - text: F
+          - listitem [ref=e602]:
+            - link "Customer Support" [ref=e603] [cursor=pointer]:
+              - /url: /mysupport/customerHelp/
+              - paragraph [ref=e604]: Customer Support
+          - listitem [ref=e605]:
+            - link "Facebook Page" [ref=e606] [cursor=pointer]:
+              - /url: https://www.facebook.com/Goibibo/
+              - paragraph [ref=e607]: Facebook Page
+          - listitem [ref=e608]:
+            - link "Twitter Handle" [ref=e609] [cursor=pointer]:
+              - /url: https://twitter.com/goibibo
+              - paragraph [ref=e610]: Twitter Handle
+          - listitem [ref=e611]:
+            - link "Report Security Issues" [ref=e612] [cursor=pointer]:
+              - /url: /vulnerability-disclosure/bugbounty/
+              - paragraph [ref=e613]: Report Security Issues
+        - list [ref=e614]:
+          - listitem [ref=e615]:
+            - paragraph [ref=e616]: travel essentials
+          - listitem [ref=e617]:
+            - link "PNR Status" [ref=e618] [cursor=pointer]:
+              - /url: /trains/check-pnr-status/
+              - paragraph [ref=e619]: PNR Status
+          - listitem [ref=e620]:
+            - link "Offers" [ref=e621] [cursor=pointer]:
+              - /url: /offers/
+              - paragraph [ref=e622]: Offers
+          - listitem [ref=e623]:
+            - link "Airline Routes" [ref=e624] [cursor=pointer]:
+              - /url: /flights/city-to-city-airlines/
+              - paragraph [ref=e625]: Airline Routes
+          - listitem [ref=e626]:
+            - link "Train Running Status" [ref=e627] [cursor=pointer]:
+              - /url: /trains/check-train-running-status/
+              - paragraph [ref=e628]: Train Running Status
+        - list [ref=e629]:
+          - listitem [ref=e630]:
+            - paragraph [ref=e631]: more links
+          - listitem [ref=e632]:
+            - link "Cheap Flights" [ref=e633] [cursor=pointer]:
+              - /url: /flights/cheap-flights/
+              - paragraph [ref=e634]: Cheap Flights
+          - listitem [ref=e635]:
+            - link "Hotels Near Me" [ref=e636] [cursor=pointer]:
+              - /url: /hotels/hotels-near-me/
+              - paragraph [ref=e637]: Hotels Near Me
+          - listitem [ref=e638]:
+            - link "My Bookings" [ref=e639] [cursor=pointer]:
+              - /url: /mysupport/trips/
+              - paragraph [ref=e640]: My Bookings
+          - listitem [ref=e641]:
+            - link "Cancellation" [ref=e642] [cursor=pointer]:
+              - /url: /mysupport/trips/
+              - paragraph [ref=e643]: Cancellation
+          - listitem [ref=e644]:
+            - link "My Account" [ref=e645] [cursor=pointer]:
+              - /url: /myaccount/settings/
+              - paragraph [ref=e646]: My Account
+          - listitem [ref=e647]:
+            - link "Wallet" [ref=e648] [cursor=pointer]:
+              - /url: /myaccount/gocash/
+              - paragraph [ref=e649]: Wallet
+          - listitem [ref=e650]:
+            - link "Advertise with Us" [ref=e651] [cursor=pointer]:
+              - /url: https://advertising.goibibo.com/ad/solutions/
+              - paragraph [ref=e652]: Advertise with Us
+      - generic [ref=e655]:
+        - list [ref=e656]:
+          - listitem [ref=e657]: Popular Flight Sectors
+          - listitem [ref=e658]:
+            - link "Kolkata to Delhi Flight |" [ref=e659] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/kolkata-to-delhi-flights/
+          - listitem [ref=e660]:
+            - link "Hyderabad to Delhi Flight |" [ref=e661] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/hyderabad-to-delhi-flights/
+          - listitem [ref=e662]:
+            - link "Chennai to Hyderabad Flight |" [ref=e663] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/chennai-to-hyderabad-flights/
+          - listitem [ref=e664]:
+            - link "Delhi to Guwahati Flight |" [ref=e665] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/delhi-to-guwahati-flights/
+          - listitem [ref=e666]:
+            - link "Lucknow to Delhi Flight |" [ref=e667] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/lucknow-to-delhi-flights/
+          - listitem [ref=e668]:
+            - link "Nagpur to Mumbai Flight |" [ref=e669] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/nagpur-to-mumbai-flights/
+          - listitem [ref=e670]:
+            - link "Ranchi to Delhi Flight |" [ref=e671] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/ranchi-to-delhi-flights/
+          - listitem [ref=e672]:
+            - link "Ahmedabad to Goa Flight |" [ref=e673] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/ahmedabad-to-goa-flights/
+          - listitem [ref=e674]:
+            - link "Mumbai to Chandigarh Flight |" [ref=e675] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/mumbai-to-chandigarh-flights/
+          - listitem [ref=e676]:
+            - link "Pune to Kolkata Flight |" [ref=e677] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/pune-to-kolkata-flights/
+          - listitem [ref=e678]:
+            - link "Bangalore to Bhubaneshwar Flight |" [ref=e679] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/bangalore-to-bhubaneswar-flights/
+          - listitem [ref=e680]:
+            - link "Bangalore to Guwahati Flight |" [ref=e681] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/bangalore-to-guwahati-flights/
+          - listitem [ref=e682]:
+            - link "Chennai to Goa Flight |" [ref=e683] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/chennai-to-goa-flights/
+          - listitem [ref=e684]:
+            - link "Chennai to Kolkata Flight |" [ref=e685] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/chennai-to-kolkata-flights/
+          - listitem [ref=e686]:
+            - link "Delhi to Jaipur Flight |" [ref=e687] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/delhi-to-jaipur-flights/
+          - listitem [ref=e688]:
+            - link "Delhi to Leh Flight |" [ref=e689] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/delhi-to-leh-flights/
+          - listitem [ref=e690]:
+            - link "Hyderabad to Goa Flight |" [ref=e691] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/hyderabad-to-goa-flights/
+          - listitem [ref=e692]:
+            - link "Bangalore to Ranchi Flight |" [ref=e693] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/bangalore-to-ranchi-flights/
+          - listitem [ref=e694]:
+            - link "Delhi to Bagdogra Flight |" [ref=e695] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/delhi-to-siliguri-flights/
+          - listitem [ref=e696]:
+            - link "Srinagar to Delhi Flight" [ref=e697] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/srinagar-to-delhi-flights/
+        - list [ref=e698]:
+          - listitem [ref=e699]: Top Routes
+          - listitem [ref=e700]:
+            - link "Chandigarh to Delhi Flight |" [ref=e701] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/chandigarh-to-delhi-flights/
+          - listitem [ref=e702]:
+            - link "Delhi to Bhopal Flight |" [ref=e703] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/delhi-to-bhopal-flights/
+          - listitem [ref=e704]:
+            - link "Delhi to Dehradun Flight |" [ref=e705] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/delhi-to-dehradun-flights/
+          - listitem [ref=e706]:
+            - link "Delhi to Udaipur Flight |" [ref=e707] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/delhi-to-udaipur-flights/
+          - listitem [ref=e708]:
+            - link "Hyderabad to Tirupati Flight |" [ref=e709] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/hyderabad-to-tirupati-flights/
+          - listitem [ref=e710]:
+            - link "Kolkata to Chennai Flight |" [ref=e711] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/kolkata-to-chennai-flights/
+          - listitem [ref=e712]:
+            - link "Kolkata to Guwahati Flight |" [ref=e713] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/kolkata-to-guwahati-flights/
+          - listitem [ref=e714]:
+            - link "Mumbai to Amritsar Flight |" [ref=e715] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/mumbai-to-amritsar-flights/
+          - listitem [ref=e716]:
+            - link "Mumbai to Dehradun Flight |" [ref=e717] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/mumbai-to-dehradun-flights/
+          - listitem [ref=e718]:
+            - link "Indore to Goa Flight |" [ref=e719] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/indore-to-goa-flights/
+          - listitem [ref=e720]:
+            - link "Jaipur to Delhi Flight |" [ref=e721] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/jaipur-to-delhi-flights/
+          - listitem [ref=e722]:
+            - link "Kolkata to Bagdogra Flight |" [ref=e723] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/kolkata-to-siliguri-flights/
+          - listitem [ref=e724]:
+            - link "Patna to Bangalore Flight |" [ref=e725] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/patna-to-bangalore-flights/
+          - listitem [ref=e726]:
+            - link "Varanasi to Delhi Flight |" [ref=e727] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/varanasi-to-delhi-flights/
+          - listitem [ref=e728]:
+            - link "Ahmedabad to Kolkata Flight |" [ref=e729] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/ahmedabad-to-kolkata-flights/
+          - listitem [ref=e730]:
+            - link "Delhi to Gorakhpur Flight |" [ref=e731] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/delhi-to-gorakhpur-flights/
+          - listitem [ref=e732]:
+            - link "Guwahati to Kolkata Flight |" [ref=e733] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/guwahati-to-kolkata-flights/
+          - listitem [ref=e734]:
+            - link "Indore to Bangalore Flight |" [ref=e735] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/indore-to-bangalore-flights/
+          - listitem [ref=e736]:
+            - link "Jaipur to Pune Flight |" [ref=e737] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/jaipur-to-pune-flights/
+          - listitem [ref=e738]:
+            - link "Mumbai to Raipur Flight" [ref=e739] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/mumbai-to-raipur-flights/
+        - list [ref=e740]:
+          - listitem [ref=e741]: Popular Domestic Routes
+          - listitem [ref=e742]:
+            - link "Patna to Kolkata Flight |" [ref=e743] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/patna-to-kolkata-flights/
+          - listitem [ref=e744]:
+            - link "Ranchi to Bangalore Flight |" [ref=e745] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/ranchi-to-bangalore-flights/
+          - listitem [ref=e746]:
+            - link "Patna to Delhi Flight |" [ref=e747] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/patna-to-delhi-flights/
+          - listitem [ref=e748]:
+            - link "Bangalore to Goa Flight |" [ref=e749] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/bangalore-to-goa-flights/
+          - listitem [ref=e750]:
+            - link "Delhi to Ranchi Flight |" [ref=e751] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/delhi-to-ranchi-flights/
+          - listitem [ref=e752]:
+            - link "Pune to Nagpur Flight |" [ref=e753] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/pune-to-nagpur-flights/
+          - listitem [ref=e754]:
+            - link "Chennai to Coimbatore Flight |" [ref=e755] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/chennai-to-coimbatore-flights/
+          - listitem [ref=e756]:
+            - link "Delhi to Srinagar Flight |" [ref=e757] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/delhi-to-srinagar-flights/
+          - listitem [ref=e758]:
+            - link "Goa to Mumbai Flight |" [ref=e759] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/goa-to-mumbai-flights/
+          - listitem [ref=e760]:
+            - link "Hyderabad to Bangalore Flight |" [ref=e761] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/hyderabad-to-bangalore-flights/
+          - listitem [ref=e762]:
+            - link "Indore to Delhi Flight |" [ref=e763] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/indore-to-delhi-flights/
+          - listitem [ref=e764]:
+            - link "Kolkata to Mumbai Flight |" [ref=e765] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/kolkata-to-mumbai-flights/
+          - listitem [ref=e766]:
+            - link "Mumbai to Nagpur Flight |" [ref=e767] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/mumbai-to-nagpur-flights/
+          - listitem [ref=e768]:
+            - link "Mumbai to Varanasi Flight |" [ref=e769] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/mumbai-to-varanasi-flights/
+          - listitem [ref=e770]:
+            - link "Pune to Goa Flight |" [ref=e771] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/pune-to-goa-flights/
+          - listitem [ref=e772]:
+            - link "Bangalore to Chennai Flight |" [ref=e773] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/bangalore-to-chennai-flights/
+          - listitem [ref=e774]:
+            - link "Bangalore to Jaipur Flight |" [ref=e775] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/bangalore-to-jaipur-flights/
+          - listitem [ref=e776]:
+            - link "Chennai to Bangalore Flight |" [ref=e777] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/chennai-to-bangalore-flights/
+          - listitem [ref=e778]:
+            - link "Chennai to Madurai Flight |" [ref=e779] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/chennai-to-madurai-flights/
+          - listitem [ref=e780]:
+            - link "Delhi to Indore Flight" [ref=e781] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/delhi-to-indore-flights/
+        - list [ref=e782]:
+          - listitem [ref=e783]: Top Sectors
+          - listitem [ref=e784]:
+            - link "Delhi to Jammu Flight |" [ref=e785] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/delhi-to-jammu-flights/
+          - listitem [ref=e786]:
+            - link "Delhi to Varanasi Flight |" [ref=e787] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/delhi-to-varanasi-flights/
+          - listitem [ref=e788]:
+            - link "Hyderabad to Chennai Flight |" [ref=e789] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/hyderabad-to-chennai-flights/
+          - listitem [ref=e790]:
+            - link "Hyderabad to Mumbai Flight |" [ref=e791] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/hyderabad-to-mumbai-flights/
+          - listitem [ref=e792]:
+            - link "Jaipur to Mumbai Flight |" [ref=e793] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/jaipur-to-mumbai-flights/
+          - listitem [ref=e794]:
+            - link "Bangalore to Srinagar Flight |" [ref=e795] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/bangalore-to-srinagar-flights/
+          - listitem [ref=e796]:
+            - link "Bhopal to Chennai Flight |" [ref=e797] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/bhopal-to-chennai-flights/
+          - listitem [ref=e798]:
+            - link "Chandigarh to Mumbai Flight |" [ref=e799] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/chandigarh-to-mumbai-flights/
+          - listitem [ref=e800]:
+            - link "Coimbatore to Ahmedabad Flight |" [ref=e801] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/coimbatore-to-ahmedabad-flights/
+          - listitem [ref=e802]:
+            - link "Coimbatore to Bangalore Flight |" [ref=e803] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/coimbatore-to-bangalore-flights/
+          - listitem [ref=e804]:
+            - link "Coimbatore to Mumbai Flight |" [ref=e805] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/coimbatore-to-mumbai-flights/
+          - listitem [ref=e806]:
+            - link "Delhi to Chandigarh Flight |" [ref=e807] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/delhi-to-chandigarh-flights/
+          - listitem [ref=e808]:
+            - link "Delhi to Coimbatore Flight |" [ref=e809] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/delhi-to-coimbatore-flights/
+          - listitem [ref=e810]:
+            - link "Delhi to Raipur Flight |" [ref=e811] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/delhi-to-raipur-flights/
+          - listitem [ref=e812]:
+            - link "Hyderabad to Kolkata Flight |" [ref=e813] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/hyderabad-to-kolkata-flights/
+          - listitem [ref=e814]:
+            - link "Hyderabad to Vijaywada Flight |" [ref=e815] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/hyderabad-to-vijayawada-flights/
+          - listitem [ref=e816]:
+            - link "Lucknow to Ahmedabad Flight |" [ref=e817] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/lucknow-to-ahmedabad-flights/
+          - listitem [ref=e818]:
+            - link "Madurai to Chennai Flight" [ref=e819] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/madurai-to-chennai-flights/
+        - list [ref=e820]:
+          - listitem [ref=e821]: Top Airline Sectors
+          - listitem [ref=e822]:
+            - link "Delhi to Goa Indigo Flight |" [ref=e823] [cursor=pointer]:
+              - /url: /flights/delhi-to-goa-indigo-airline-schedule/
+          - listitem [ref=e824]:
+            - link "Delhi to Mumbai Indigo Flight |" [ref=e825] [cursor=pointer]:
+              - /url: /flights/delhi-to-mumbai-indigo-airline-schedule/
+          - listitem [ref=e826]:
+            - link "Mumbai to Delhi Air India Flight |" [ref=e827] [cursor=pointer]:
+              - /url: /flights/mumbai-to-delhi-air-india-airline-schedule/
+          - listitem [ref=e828]:
+            - link "Delhi to Mumbai Air India Flight |" [ref=e829] [cursor=pointer]:
+              - /url: /flights/delhi-to-mumbai-air-india-airline-schedule/
+          - listitem [ref=e830]:
+            - link "Delhi to Goa Air India Flight |" [ref=e831] [cursor=pointer]:
+              - /url: /flights/delhi-to-goa-air-india-airline-schedule/
+          - listitem [ref=e832]:
+            - link "Mumbai to Delhi Vistara Flight |" [ref=e833] [cursor=pointer]:
+              - /url: /flights/mumbai-to-delhi-vistara-airline-schedule/
+          - listitem [ref=e834]:
+            - link "Bangalore to Delhi Indigo Flight |" [ref=e835] [cursor=pointer]:
+              - /url: /flights/bangalore-to-delhi-indigo-airline-schedule/
+          - listitem [ref=e836]:
+            - link "Delhi to Mumbai Vistara Flight |" [ref=e837] [cursor=pointer]:
+              - /url: /flights/delhi-to-mumbai-vistara-airline-schedule/
+          - listitem [ref=e838]:
+            - link "Delhi to Bangalore Indigo Flight |" [ref=e839] [cursor=pointer]:
+              - /url: /flights/delhi-to-bangalore-indigo-airline-schedule/
+          - listitem [ref=e840]:
+            - link "Mumbai to Delhi Indigo Flight |" [ref=e841] [cursor=pointer]:
+              - /url: /flights/mumbai-to-delhi-indigo-airline-schedule/
+          - listitem [ref=e842]:
+            - link "Delhi to Hyderabad Spicejet Flight |" [ref=e843] [cursor=pointer]:
+              - /url: /flights/delhi-to-hyderabad-spicejet-airline-schedule/
+          - listitem [ref=e844]:
+            - link "Delhi to Bangalore Air India Flight |" [ref=e845] [cursor=pointer]:
+              - /url: /flights/delhi-to-bangalore-air-india-airline-schedule/
+          - listitem [ref=e846]:
+            - link "Kolkata to Delhi Indigo Flight |" [ref=e847] [cursor=pointer]:
+              - /url: /flights/kolkata-to-delhi-indigo-airline-schedule/
+          - listitem [ref=e848]:
+            - link "Delhi to Kolkata Indigo Flight |" [ref=e849] [cursor=pointer]:
+              - /url: /flights/delhi-to-kolkata-indigo-airline-schedule/
+          - listitem [ref=e850]:
+            - link "Delhi to Patna Indigo Flight |" [ref=e851] [cursor=pointer]:
+              - /url: /flights/delhi-to-patna-indigo-airline-schedule/
+          - listitem [ref=e852]:
+            - link "Pune to Delhi Indigo Flight |" [ref=e853] [cursor=pointer]:
+              - /url: /flights/pune-to-delhi-indigo-airline-schedule/
+          - listitem [ref=e854]:
+            - link "Kolkata to Bangalore Indigo Flight |" [ref=e855] [cursor=pointer]:
+              - /url: /flights/kolkata-to-bangalore-indigo-airline-schedule/
+          - listitem [ref=e856]:
+            - link "Bangalore to Delhi Air India Flight |" [ref=e857] [cursor=pointer]:
+              - /url: /flights/bangalore-to-delhi-air-india-airline-schedule/
+          - listitem [ref=e858]:
+            - link "Bangalore to Mumbai Indigo Flight |" [ref=e859] [cursor=pointer]:
+              - /url: /flights/bangalore-to-mumbai-indigo-airline-schedule/
+          - listitem [ref=e860]:
+            - link "Mumbai to Goa Indigo Flight" [ref=e861] [cursor=pointer]:
+              - /url: /flights/mumbai-to-goa-indigo-airline-schedule/
+        - list [ref=e862]:
+          - listitem [ref=e863]: Important Routes
+          - listitem [ref=e864]:
+            - link "Madurai to Hyderabad Flight |" [ref=e865] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/madurai-to-hyderabad-flights/
+          - listitem [ref=e866]:
+            - link "Mumbai to Srinagar Flight |" [ref=e867] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/mumbai-to-srinagar-flights/
+          - listitem [ref=e868]:
+            - link "Pune to Ranchi Flight |" [ref=e869] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/pune-to-ranchi-flights/
+          - listitem [ref=e870]:
+            - link "Raipur to Hyderabad Flight |" [ref=e871] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/raipur-to-hyderabad-flights/
+          - listitem [ref=e872]:
+            - link "Raipur to Mumbai Flight |" [ref=e873] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/raipur-to-mumbai-flights/
+          - listitem [ref=e874]:
+            - link "Bhopal to Hyderabad Flight |" [ref=e875] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/bhopal-to-hyderabad-flights/
+          - listitem [ref=e876]:
+            - link "Bhubaneshwar to Chennai Flight |" [ref=e877] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/bhubaneswar-to-chennai-flights/
+          - listitem [ref=e878]:
+            - link "Chennai to Nagpur Flight |" [ref=e879] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/chennai-to-nagpur-flights/
+          - listitem [ref=e880]:
+            - link "Chennai to Port Blair Flight |" [ref=e881] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/chennai-to-port-blair-flights/
+          - listitem [ref=e882]:
+            - link "Cochin to Chennai Flight |" [ref=e883] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/ernakulam-to-chennai-flights/
+          - listitem [ref=e884]:
+            - link "Delhi to Mangalore Flight |" [ref=e885] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/delhi-to-mangalore-flights/
+          - listitem [ref=e886]:
+            - link "Hyderabad to Nagpur Flight |" [ref=e887] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/hyderabad-to-nagpur-flights/
+          - listitem [ref=e888]:
+            - link "Jammu to Delhi Flight |" [ref=e889] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/jammu-to-delhi-flights/
+          - listitem [ref=e890]:
+            - link "Kolkata to Aizawl Flight |" [ref=e891] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/kolkata-to-aizawl-flights/
+          - listitem [ref=e892]:
+            - link "Lucknow to Hyderabad Flight |" [ref=e893] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/lucknow-to-hyderabad-flights/
+          - listitem [ref=e894]:
+            - link "Udaipur to Delhi Flight |" [ref=e895] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/udaipur-to-delhi-flights/
+          - listitem [ref=e896]:
+            - link "Agartala to Delhi Flight |" [ref=e897] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/agartala-to-delhi-flights/
+          - listitem [ref=e898]:
+            - link "Bangalore to Imphal Flight |" [ref=e899] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/bangalore-to-imphal-flights/
+          - listitem [ref=e900]:
+            - link "Imphal to Guwahati Flight |" [ref=e901] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/imphal-to-guwahati-flights/
+          - listitem [ref=e902]:
+            - link "Imphal to Kolkata Flight |" [ref=e903] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/imphal-to-kolkata-flights/
+          - listitem [ref=e904]:
+            - link "Indore to Raipur Flight |" [ref=e905] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/indore-to-raipur-flights/
+          - listitem [ref=e906]:
+            - link "Kozhikode to Chennai Flight |" [ref=e907] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/kozhikode-to-chennai-flights/
+          - listitem [ref=e908]:
+            - link "Mumbai to Imphal Flight" [ref=e909] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/mumbai-to-imphal-flights/
+        - list [ref=e910]:
+          - listitem [ref=e911]: Trending Domestic Routes
+          - listitem [ref=e912]:
+            - link "Ahmedabad to Mumbai Flight |" [ref=e913] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/ahmedabad-to-mumbai-flights/
+          - listitem [ref=e914]:
+            - link "Bagdogra to Kolkata Flight |" [ref=e915] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/siliguri-to-kolkata-flights/
+          - listitem [ref=e916]:
+            - link "Bangalore to Udaipur Flight |" [ref=e917] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/bangalore-to-udaipur-flights/
+          - listitem [ref=e918]:
+            - link "Bhopal to Bangalore Flight |" [ref=e919] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/bhopal-to-bangalore-flights/
+          - listitem [ref=e920]:
+            - link "Bhubaneshwar to Mumbai Flight |" [ref=e921] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/bhubaneswar-to-mumbai-flights/
+          - listitem [ref=e922]:
+            - link "Chandigarh to Chennai Flight |" [ref=e923] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/chandigarh-to-chennai-flights/
+          - listitem [ref=e924]:
+            - link "Chennai to Jaipur Flight |" [ref=e925] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/chennai-to-jaipur-flights/
+          - listitem [ref=e926]:
+            - link "Delhi to Vadodara Flight |" [ref=e927] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/delhi-to-vadodara-flights/
+          - listitem [ref=e928]:
+            - link "Goa to Pune Flight |" [ref=e929] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/goa-to-pune-flights/
+          - listitem [ref=e930]:
+            - link "Hyderabad to Coimbatore Flight |" [ref=e931] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/hyderabad-to-coimbatore-flights/
+          - listitem [ref=e932]:
+            - link "Hyderabad to Patna Flight |" [ref=e933] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/hyderabad-to-patna-flights/
+          - listitem [ref=e934]:
+            - link "Jaipur to Bangalore Flight |" [ref=e935] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/jaipur-to-bangalore-flights/
+          - listitem [ref=e936]:
+            - link "Lucknow to Kolkata Flight |" [ref=e937] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/lucknow-to-kolkata-flights/
+          - listitem [ref=e938]:
+            - link "Mangalore to Bangalore Flight |" [ref=e939] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/mangalore-to-bangalore-flights/
+          - listitem [ref=e940]:
+            - link "Mumbai to Coimbatore Flight |" [ref=e941] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/mumbai-to-coimbatore-flights/
+          - listitem [ref=e942]:
+            - link "Mumbai to Indore Flight |" [ref=e943] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/mumbai-to-indore-flights/
+          - listitem [ref=e944]:
+            - link "Mumbai to Rajkot Flight |" [ref=e945] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/mumbai-to-rajkot-flights/
+          - listitem [ref=e946]:
+            - link "Mumbai to Surat Flight |" [ref=e947] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/mumbai-to-surat-flights/
+          - listitem [ref=e948]:
+            - link "Mumbai to Vijaywada Flight |" [ref=e949] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/mumbai-to-vijayawada-flights/
+          - listitem [ref=e950]:
+            - link "Pune to Chennai Flight |" [ref=e951] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/pune-to-chennai-flights/
+          - listitem [ref=e952]:
+            - link "Bhubaneshwar to Kolkata Flight |" [ref=e953] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/bhubaneswar-to-kolkata-flights/
+          - listitem [ref=e954]:
+            - link "Delhi to Kozhikode Flight |" [ref=e955] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/delhi-to-kozhikode-flights/
+          - listitem [ref=e956]:
+            - link "Mumbai to Jodhpur Flight |" [ref=e957] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/mumbai-to-jodhpur-flights/
+          - listitem [ref=e958]:
+            - link "Ranchi to Mumbai Flight |" [ref=e959] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/ranchi-to-mumbai-flights/
+          - listitem [ref=e960]:
+            - link "Vadodara to Chennai Flight" [ref=e961] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/vadodara-to-chennai-flights/
+        - list [ref=e962]:
+          - listitem [ref=e963]: New Udaan Sectors
+          - listitem [ref=e964]:
+            - link "Guwahati to Rupsi Flight |" [ref=e965] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/guwahati-to-rupsi-flights/
+          - listitem [ref=e966]:
+            - link "Rupsi to Kolkata Flight |" [ref=e967] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/rupsi-to-kolkata-flights/
+          - listitem [ref=e968]:
+            - link "Guwahati to Agartala Flight |" [ref=e969] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/guwahati-to-agartala-flights/
+          - listitem [ref=e970]:
+            - link "Agartala to Dibrugarh Flight |" [ref=e971] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/agartala-to-dibrugarh-flights/
+          - listitem [ref=e972]:
+            - link "Dibrugarh to Agartala Flight |" [ref=e973] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/guwahati-to-rupsi-flights/
+          - listitem [ref=e974]:
+            - link "Agartala to Guwahati Flight |" [ref=e975] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/agartala-to-guwahati-flights/
+          - listitem [ref=e976]:
+            - link "Guwahati to Pasighat Flight |" [ref=e977] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/guwahati-to-pasighat-flights/
+          - listitem [ref=e978]:
+            - link "Pasighat to Shillong Flight |" [ref=e979] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/pasighat-to-shillong-flights/
+          - listitem [ref=e980]:
+            - link "Shillong to Pasighat Flight |" [ref=e981] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/shillong-to-pasighat-flights/
+          - listitem [ref=e982]:
+            - link "Pasighat to Guwahati Flight" [ref=e983] [cursor=pointer]:
+              - /url: https://www.goibibo.com/flights/pasighat-to-guwahati-flights/
+        - list [ref=e984]:
+          - listitem [ref=e985]: Travel Insurance
+          - listitem [ref=e986]:
+            - link "Travel Insurance for Australia |" [ref=e987] [cursor=pointer]:
+              - /url: /travel-insurance/australia/
+          - listitem [ref=e988]:
+            - link "Travel Insurance for Bali |" [ref=e989] [cursor=pointer]:
+              - /url: /travel-insurance/bali/
+          - listitem [ref=e990]:
+            - link "Travel Insurance for Canada |" [ref=e991] [cursor=pointer]:
+              - /url: /travel-insurance/canada/
+          - listitem [ref=e992]:
+            - link "Travel Insurance for Dubai - UAE |" [ref=e993] [cursor=pointer]:
+              - /url: /travel-insurance/dubai/
+          - listitem [ref=e994]:
+            - link "Travel Insurance for Europe |" [ref=e995] [cursor=pointer]:
+              - /url: /travel-insurance/europe/
+          - listitem [ref=e996]:
+            - link "Travel Insurance for Germany |" [ref=e997] [cursor=pointer]:
+              - /url: /travel-insurance/germany/
+          - listitem [ref=e998]:
+            - link "Travel Insurance for Indonesia |" [ref=e999] [cursor=pointer]:
+              - /url: /travel-insurance/indonesia/
+          - listitem [ref=e1000]:
+            - link "Travel Insurance for Italy |" [ref=e1001] [cursor=pointer]:
+              - /url: /travel-insurance/italy/
+          - listitem [ref=e1002]:
+            - link "Travel Insurance for Japan |" [ref=e1003] [cursor=pointer]:
+              - /url: /travel-insurance/japan/
+          - listitem [ref=e1004]:
+            - link "Travel Insurance for Malaysia |" [ref=e1005] [cursor=pointer]:
+              - /url: /travel-insurance/malaysia/
+          - listitem [ref=e1006]:
+            - link "Travel Insurance for Maldives |" [ref=e1007] [cursor=pointer]:
+              - /url: /travel-insurance/maldives/
+          - listitem [ref=e1008]:
+            - link "Travel Insurance for New Zealand |" [ref=e1009] [cursor=pointer]:
+              - /url: /travel-insurance/new-zealand/
+          - listitem [ref=e1010]:
+            - link "Travel Insurance for Singapore |" [ref=e1011] [cursor=pointer]:
+              - /url: /travel-insurance/singapore/
+          - listitem [ref=e1012]:
+            - link "Travel Insurance for Spain |" [ref=e1013] [cursor=pointer]:
+              - /url: /travel-insurance/spain/
+          - listitem [ref=e1014]:
+            - link "Travel Insurance for Sri Lanka |" [ref=e1015] [cursor=pointer]:
+              - /url: /travel-insurance/sri-lanka/
+          - listitem [ref=e1016]:
+            - link "Travel Insurance for Switzerland |" [ref=e1017] [cursor=pointer]:
+              - /url: /travel-insurance/switzerland/
+          - listitem [ref=e1018]:
+            - link "Travel Insurance for Thailand |" [ref=e1019] [cursor=pointer]:
+              - /url: /travel-insurance/thailand/
+          - listitem [ref=e1020]:
+            - link "Travel Insurance for Turkey |" [ref=e1021] [cursor=pointer]:
+              - /url: /travel-insurance/turkey/
+          - listitem [ref=e1022]:
+            - link "Travel Insurance for UK - United Kingdom |" [ref=e1023] [cursor=pointer]:
+              - /url: /travel-insurance/uk/
+          - listitem [ref=e1024]:
+            - link "Travel Insurance for USA - United States |" [ref=e1025] [cursor=pointer]:
+              - /url: /travel-insurance/usa/
+          - listitem [ref=e1026]:
+            - link "Travel Insurance for Vietnam |" [ref=e1027] [cursor=pointer]:
+              - /url: /travel-insurance/vietnam/
+          - listitem [ref=e1028]:
+            - link "Travel Insurance for Asia |" [ref=e1029] [cursor=pointer]:
+              - /url: /travel-insurance/asia/
+          - listitem [ref=e1030]:
+            - link "Travel Insurance for Schengen Visa |" [ref=e1031] [cursor=pointer]:
+              - /url: /travel-insurance/schengen/
+          - listitem [ref=e1032]:
+            - link "Travel Insurance for Bhutan |" [ref=e1033] [cursor=pointer]:
+              - /url: /travel-insurance/bhutan/
+          - listitem [ref=e1034]:
+            - link "Travel Insurance for China |" [ref=e1035] [cursor=pointer]:
+              - /url: /travel-insurance/china/
+          - listitem [ref=e1036]:
+            - link "Travel Insurance for Hong Kong |" [ref=e1037] [cursor=pointer]:
+              - /url: /travel-insurance/hong-kong/
+          - listitem [ref=e1038]:
+            - link "Travel Insurance for Ireland |" [ref=e1039] [cursor=pointer]:
+              - /url: /travel-insurance/ireland/
+          - listitem [ref=e1040]:
+            - link "Travel Insurance for Nepal |" [ref=e1041] [cursor=pointer]:
+              - /url: /travel-insurance/nepal/
+          - listitem [ref=e1042]:
+            - link "Travel Insurance for Qatar |" [ref=e1043] [cursor=pointer]:
+              - /url: /travel-insurance/qatar/
+          - listitem [ref=e1044]:
+            - link "Travel Insurance for Russia |" [ref=e1045] [cursor=pointer]:
+              - /url: /travel-insurance/russia/
+          - listitem [ref=e1046]:
+            - link "Travel Insurance for Philippines" [ref=e1047] [cursor=pointer]:
+              - /url: /travel-insurance/philippines/
+      - generic [ref=e1048]:
+        - generic [ref=e1049]:
+          - generic [ref=e1050]:
+            - paragraph [ref=e1051]: Follow Us
+            - generic [ref=e1052]:
+              - link "Facebook" [ref=e1053] [cursor=pointer]:
+                - /url: http://www.facebook.com/goibibo
+              - link "Twitter" [ref=e1055] [cursor=pointer]:
+                - /url: http://twitter.com/goibibo
+              - link "youtube" [ref=e1057] [cursor=pointer]:
+                - /url: http://www.youtube.com/user/goibibo
+              - link "Google Plus" [ref=e1059] [cursor=pointer]:
+                - /url: https://plus.google.com/+goibibo/
+          - generic [ref=e1060]:
+            - paragraph [ref=e1061]: Book Tickets faster. Download our mobile Apps
+            - generic [ref=e1062]:
+              - link [ref=e1063] [cursor=pointer]:
+                - /url: https://play.google.com/store/apps/details?id=com.goibibo&referrer=af_tranid%3DvxsPvRUmXy7VkUyrYCgpaQ%26pid%3Dmobile_site%26c%3Dm_header%26af_web_id%3Df6a83147-2300-4c5b-860d-d0a4e2e56160-c%26utm_source%3Dmobile_site%26utm_campaign%3Dm_header
+              - link [ref=e1065] [cursor=pointer]:
+                - /url: https://apps.apple.com/in/app/goibibo-flight-bus-hotel-booking/id631927169
+        - generic [ref=e1074]:
+          - generic [ref=e1075]:
+            - link [ref=e1076] [cursor=pointer]:
+              - /url: https://www.makemytrip.com/
+            - link [ref=e1078] [cursor=pointer]:
+              - /url: https://www.redbus.in/
+          - generic [ref=e1080]: © 2026 Makemytrip (India) Private Limited. All rights reserved
+```
